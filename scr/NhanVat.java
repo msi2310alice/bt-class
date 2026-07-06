@@ -1,11 +1,12 @@
 package scr;
 public class NhanVat {
     private String ten;
-    private double mau = 100;
+    private double mau;
     private double sucManh;
 
     public NhanVat(){}
     public NhanVat(String ten, double sucManh){
+        this.mau = 100;
         this.ten = ten;
         this.sucManh = sucManh;
     }
@@ -18,12 +19,18 @@ public class NhanVat {
     public double getSucManh() {
         return this.sucManh;
     }
+    public void setMau(double sucManh){
+        this.mau -= sucManh;
+    }
     public void gioiThieu(){
         System.out.println("Ten: " + this.ten + ",  Mau: " + this.mau);
 
     }
-    public double tanCong(NhanVat x){
-        this.mau = this.mau - x.getSucManh();
-        return this.mau;
+    public void tanCong(NhanVat x){
+        if(x.getMau()<=0){
+            System.out.println("Nhan vat da chet.");
+        }else{
+            x.setMau(this.sucManh);
+        }
     }
 }
