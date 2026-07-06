@@ -23,7 +23,7 @@ public class NhanVat {
         this.mau -= sucManh;
     }
     public void gioiThieu(){
-        System.out.println("Ten: " + this.ten + ",  Mau: " + this.mau);
+        System.out.println("Ten: " + this.ten + ",  Mau: " + this.mau + ", Suc manh: "+ this.sucManh);
 
     }
     public void tanCong(NhanVat x){
